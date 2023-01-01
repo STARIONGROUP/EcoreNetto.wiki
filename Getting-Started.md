@@ -34,3 +34,7 @@ The followingi images present the Ecore Components and the Ecore Relationships, 
 <img alt="Ecore Components" src="http://download.eclipse.org/modeling/emf/emf/javadoc/2.9.0/org/eclipse/emf/ecore/doc-files/EcoreHierarchy.gif" width="600">
 
 <img alt="Ecore Relationships, attributes and operations" src="http://download.eclipse.org/modeling/emf/emf/javadoc/2.9.0/org/eclipse/emf/ecore/doc-files/EcoreRelations.gif" width="600">
+
+## Example Project - SysML2.NET
+
+The [SysML2.NET](https://github.com/RHEAGROUP/SysML2.NET) solution makes use of ECore, EcoreNetto and Handlebars.NET to generate code. Have a look at the [SysML2.NET.CodeGenerator](https://github.com/RHEAGROUP/SysML2.NET/tree/development/SysML2.NET.CodeGenerator) project to get inspired.
