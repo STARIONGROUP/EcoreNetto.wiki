@@ -48,4 +48,5 @@ In case you want to push the new nugets to https://nuget.org use the following c
 ```
 dotnet nuget push ECoreNetto.MAJOR.MINOR.PATCH.nupkg --source https://api.nuget.org/v3/index.json --api-key "your-api-key"
 dotnet nuget push ECoreNetto.Extensions.MAJOR.MINOR.PATCH.nupkg --source https://api.nuget.org/v3/index.json --api-key "your-api-key"
+dotnet nuget push ECoreNetto.HandleBars.MAJOR.MINOR.PATCH.nupkg --source https://api.nuget.org/v3/index.json --api-key "your-api-key"
 ```
