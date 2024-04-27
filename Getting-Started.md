@@ -37,4 +37,4 @@ The followingi images present the Ecore Components and the Ecore Relationships, 
 
 ## Example Project - SysML2.NET
 
-The [SysML2.NET](https://github.com/RHEAGROUP/SysML2.NET) solution makes use of ECore, EcoreNetto and Handlebars.NET to generate code. Have a look at the [SysML2.NET.CodeGenerator](https://github.com/RHEAGROUP/SysML2.NET/tree/development/SysML2.NET.CodeGenerator) project to get inspired.
+The [SysML2.NET](https://github.com/STARIONGROUP/SysML2.NET) solution makes use of ECore, EcoreNetto and Handlebars.NET to generate code. Have a look at the [SysML2.NET.CodeGenerator](https://github.com/STARIONGROUP/SysML2.NET/tree/development/SysML2.NET.CodeGenerator) project to get inspired.
