@@ -17,6 +17,12 @@
 dotnet tool install --global ecoretools
 ```
 
+or
+
+```
+dotnet tool install --global ECoreNetto.Tools --version 0.1.0
+```
+
 ## How To
 
 Currently `ecoretools` can generate 1 report. This is an excel spreadsheet that contains a list of all classes, their attributes and documentation.
