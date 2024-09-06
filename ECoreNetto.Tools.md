@@ -4,7 +4,7 @@
 
 ## Installation
 
-### Windows
+### Windows 64 bit
 
 - Download the executable from the latest [release](https://github.com/STARIONGROUP/EcoreNetto/releases). The filename is `ECoreNetto.Tools.exe`
 - Verify that the hash is the same as is documented on the release notes
