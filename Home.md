@@ -2,7 +2,25 @@
 
 ## Introduction
 
-ECoreNetto is a dotnet core library that is used to deserialize an Ecore meta-model for the purpose of code generation. Ecore is a meta-model used to represent models in the Eclipse Modelling Framework. EMF is a powerful framework and code generation facility for building Java applications based on simple model definitions. The intention of ECoreNetto is not to be a port of EMF, it aims at bridging the gap to the .NET world to facilitate code generation of C# class libraries based on an Ecore model using the .NET code available tooling and libraries.
+ECoreNetto is a suite of dotnet core libraries and tools that are used to deserialize an Ecore meta-model for the purpose of code generation. Ecore is a meta-model used to represent models in the Eclipse Modelling Framework. EMF is a powerful framework and code generation facility for building Java applications based on simple model definitions. The intention of ECoreNetto is not to be a port of EMF, it aims at bridging the gap to the .NET world to facilitate code generation of C# class libraries based on an Ecore model using the .NET code available tooling and libraries.
+
+## ECoreNetto
+
+The core library used to deserialize an ecore file and create an in memory ECore model object graph.
+
+## ECoreNetto.Extensions
+
+The **ECoreNetto.Extensions** library provides extensions methods to the EcoreNetto library to support code generation. This library is part of the EcoreNetto ecosystem.
+
+## ECoreNetto.HandleBars
+
+The **ECoreNetto.HandleBars** library provides [HandleBars](https://github.com/Handlebars-Net/Handlebars.Net) helpers to support code generation. This library is part of the EcoreNetto ecosystem.
+
+## ECoreNetto.Tools
+
+The **ECoreNetto.Tools** commandline application is used to generate reports on the content of the Ecore model. Find the documentation [here](https://github.com/STARIONGROUP/EcoreNetto/wiki/ECoreNetto.Tools).
+
+## Code Quality
 
 [![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=STARIONGROUP_EcoreNetto&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=STARIONGROUP_EcoreNetto)
 [![Code Smells](https://sonarcloud.io/api/project_badges/measure?project=STARIONGROUP_EcoreNetto&metric=code_smells)](https://sonarcloud.io/summary/new_code?id=STARIONGROUP_EcoreNetto)
@@ -17,13 +35,16 @@ ECoreNetto is a dotnet core library that is used to deserialize an Ecore meta-mo
 
 ## Installation
 
-The package is available on Nuget at https://www.nuget.org/packages/ECoreNetto/
+The package are available on Nuget at:
 
-[![NuGet Badge](https://buildstats.info/nuget/ECoreNetto)](https://buildstats.info/nuget/ECoreNetto)
+  - ECoreNetto: ![NuGet Downloads](https://img.shields.io/nuget/dt/:ECoreNetto)
+  - ECoreNetto.Extensions: ![NuGet Downloads](https://img.shields.io/nuget/dt/:ECoreNetto.Extensions)
+  - ECoreNetto.HandleBars: ![NuGet Downloads](https://img.shields.io/nuget/dt/:ECoreNetto.HandleBars)
+  - ECoreNetto.Tools: ![NuGet Downloads](https://img.shields.io/nuget/dt/:ECoreNetto.Tools)
 
 ## Build Status
 
-GitHub actions are used to build and test the library
+GitHub actions are used to build and test the EcoreNetto libraries
 
 Branch | Build Status
 ------- | :------------
@@ -33,3 +54,12 @@ Development | ![Build Status](https://github.com/STARIONGROUP/EcoreNetto/actions
 ## Ecore Documentation
 
 http://download.eclipse.org/modeling/emf/emf/javadoc/2.10.0/index.html?org/eclipse/emf/ecore/EObject.html
+
+# License
+
+The EcoreNetto libraries are provided to the community under the Apache License 2.0.
+
+# Contributions
+
+Contributions to the code-base are welcome. However, before we can accept your contributions we ask any contributor to sign 
+the Contributor License Agreement (CLA) and send this digitaly signed to s.gerene@stariongroup.eu. You can find the CLA's in the CLA folder.
