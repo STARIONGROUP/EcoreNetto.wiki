@@ -37,10 +37,10 @@ The **ECoreNetto.Tools** commandline application is used to generate reports on 
 
 The package are available on Nuget at:
 
-  - ECoreNetto: ![NuGet Version](https://img.shields.io/nuget/v/EcoreNetto)
-  - ECoreNetto.Extensions: ![NuGet Version](https://img.shields.io/nuget/v/EcoreNetto.Extensions)
-  - ECoreNetto.HandleBars: ![NuGet Version](https://img.shields.io/nuget/v/EcoreNetto.HandleBars)
-  - ECoreNetto.Tools: ![NuGet Version](https://img.shields.io/nuget/v/EcoreNetto.Tools)
+  - [ECoreNetto](https://www.nuget.org/packages/ECoreNetto): ![NuGet Version](https://img.shields.io/nuget/v/EcoreNetto)
+  - [ECoreNetto.Extensions](https://www.nuget.org/packages/ECoreNetto.Extensions): ![NuGet Version](https://img.shields.io/nuget/v/EcoreNetto.Extensions)
+  - [ECoreNetto.HandleBars](https://www.nuget.org/packages/ECoreNetto.HandleBars): ![NuGet Version](https://img.shields.io/nuget/v/EcoreNetto.HandleBars)
+  - [ECoreNetto.Tools](https://www.nuget.org/packages/ECoreNetto.Tools): ![NuGet Version](https://img.shields.io/nuget/v/EcoreNetto.Tools)
 
 ## Build Status
 
