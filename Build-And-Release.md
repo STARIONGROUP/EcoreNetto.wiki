@@ -46,7 +46,7 @@ the **release.bat** file automates these steps, execute it from the commandline 
 The **release.bat** includes the `EcoreNetto.Tools` package tool and publishes that to nuget. For windows users that do not have access to nuget.org to install the application a self-contained executable is made available. Run the following command from the solution folder.
 
 ```
-dotnet publish -c Release ECoreNetto.Tools\ECoreNetto.Tools.csproj -r win-x64 --self-contained true -p:PublishSingleFile=true
+dotnet publish -c Release ECoreNetto.Tools\ECoreNetto.Tools.csproj -r win-x64 --self-contained true -p:PublishSingleFile=true -o ReleaseBuilds
 ```
 
 Compute the SHA-256 of the `ECoreNetto.Tools.Exe` file. Upload the file to the release notes page and include the hash in the text.
