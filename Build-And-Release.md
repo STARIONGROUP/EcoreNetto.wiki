@@ -8,6 +8,22 @@ The following tools are used by the Starion Group development team:
   - Resharper Ultimate 2022.1.2 or later
   - Git Extensions
 
+The solution is `ECoreNetto.sln`. The command line tool (`ECoreNetto.Tools`) targets **net10.0** and the test projects target net10.0, so the **.NET 10 SDK** is required; the libraries target `netstandard2.0`.
+
+## Build and Test
+
+```
+dotnet restore ECoreNetto.sln
+dotnet build ECoreNetto.sln            # add -c Release for release builds
+dotnet test ECoreNetto.sln             # run all tests (NUnit)
+```
+
+All new code must reach at least 80% line/branch coverage, which is enforced by the SonarCloud quality gate on new code. Collect coverage with:
+
+```
+dotnet test ECoreNetto.sln --collect:"XPlat Code Coverage" --settings coverlet.runsettings
+```
+
 ## Prepare for Release
 
 Follow the steps to create pre-release nugets that are not optimized using the **Debug** configuration or a release nugets using the **Release** configuration:

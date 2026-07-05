@@ -14,11 +14,15 @@ The **ECoreNetto.Extensions** library provides extensions methods to the EcoreNe
 
 ## ECoreNetto.HandleBars
 
-The **ECoreNetto.HandleBars** library provides [HandleBars](https://github.com/Handlebars-Net/Handlebars.Net) helpers to support code generation. This library is part of the EcoreNetto ecosystem.
+The **ECoreNetto.HandleBars** library provides [HandleBars](https://github.com/Handlebars-Net/Handlebars.Net) helpers to support code generation and reporting. This library is part of the EcoreNetto ecosystem.
+
+## ECoreNetto.Reporting
+
+The **ECoreNetto.Reporting** library contains the report generators (HTML, Markdown, Excel and a text inspection report) that turn an Ecore model into human-readable documentation. The HTML report is a single self-contained document with collapsible sections and embedded, downloadable SVG inheritance and association diagrams. Every report can also be produced as a single **combined** report for a multi-file metamodel. This library is the engine behind **ECoreNetto.Tools**. Find the documentation [here](https://github.com/STARIONGROUP/EcoreNetto/wiki/Reporting).
 
 ## ECoreNetto.Tools
 
-The **ECoreNetto.Tools** commandline application is used to generate reports on the content of the Ecore model. Find the documentation [here](https://github.com/STARIONGROUP/EcoreNetto/wiki/ECoreNetto.Tools).
+The **ECoreNetto.Tools** commandline application is used to generate reports (HTML, Markdown, Excel and inspection) on the content of one or more Ecore models. Find the documentation [here](https://github.com/STARIONGROUP/EcoreNetto/wiki/ECoreNetto.Tools).
 
 ## Code Quality
 

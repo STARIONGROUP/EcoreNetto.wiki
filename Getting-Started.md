@@ -16,16 +16,18 @@ Ecore is a meta-model used to represent models in the Eclipse Modelling Framewor
 
 An Ecore meta-model can be distributed accross different files. This usualy happens when a meta-model is created in a modular way and one meta-model uses a type or class that has been defined in another meta-model. In Ecore a file is actualy called a `Resource`. Multiple resoures can be combined in one `ResourceSet`. The `ResourceSet` class has a factory method to create a `Resource` using a `URI`. The created `Resource` exposes the `Load` method to start loading the content of the `Resource`. The result of `Load` is an instance of `EPackage`. This is the root package of the `Resource`. If in the loaded `Resource` another `Resource` is referenced, ecorrenetto will start loading that `Resource` as well. The following code snippet demonstrates how to load a `Resource`:
 
-```
+```csharp
 public void Load()
 {
     var path = "some-file-path.ecore";
     var uri = new Uri(path);
     var resourceSet = new ResourceSet();
-    var resource = ResourceSet.CreateResource(uri);
+    var resource = resourceSet.CreateResource(uri);
     var root = resource.Load(null);
 }
 ```
+
+When the loaded `Resource` references types defined in other `.ecore` files, ecorenetto demand-loads those files into the same `ResourceSet` and resolves the cross-file references (this includes references where a file name differs from its root package name). After loading, `resourceSet.Resources` holds the entry resource plus every demand-loaded resource, and each resource exposes its root `EPackage` through its `Contents`. This is what the combined multi-file reports build on (see [[Reporting]]).
 
 ## Working with a Model
 
